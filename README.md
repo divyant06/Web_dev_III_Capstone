@@ -1,7 +1,7 @@
-Name - Vansh Viraj Bisht
-Roll no. 2501010183
+Name - Divyant
+Roll no. 2501010230
 Btech Cse Core 
-Section A
+Section C
 
 # Forgotten Places
 
